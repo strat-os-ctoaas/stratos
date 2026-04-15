@@ -3,71 +3,98 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StratOS – CTO-as-a-Service</title>
+  <title>StrarOS – AI Systems That Actually Ship</title>
+
+  <!-- Load Inter font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Load your external CSS -->
   <link rel="stylesheet" href="styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-  <script src="https://kit.fontawesome.com/a2e0e6edb1.js" crossorigin="anonymous"></script>
 </head>
+
 <body>
+
   <header>
     <div class="container">
       <h1>StratOS</h1>
-      <p class="tagline">CTO-as-a-Service for Visionary Teams</p>
+      <p class="tagline">AI systems that actually ship</p>
     </div>
   </header>
 
   <section class="hero">
     <div class="container">
-      <h2>Strategic Technology Leadership On-Demand</h2>
-      <p>StratOS helps ambitious companies scale by providing seasoned CTO expertise without the overhead of full-time hires.</p>
-      <a href="#contact" class="btn primary">Let's Connect</a>
+      <h2>I build AI systems that actually ship</h2>
+      <p>
+        Agentic workflows, automation, and AI‑enabled engineering tools for early‑stage and growth‑stage companies
+      </p>
+      <a href="#contact" class="btn primary">Let’s talk about what to build →</a>
     </div>
   </section>
 
-  <section class="services">
+  <section class="services" id="services">
     <div class="container">
-      <h3>What StratOS Offers</h3>
+      <h3>What I Do</h3>
+
       <div class="grid">
+
         <div class="card">
-          <i class="fas fa-compass"></i>
-          <h4>Technology Vision</h4>
-          <p>Define the right roadmap, architecture, and systems for growth.</p>
+          <i>⚙️</i>
+          <h4>Agentic Workflows & Automation</h4>
+          <p>
+            AI agents that perform multi‑step tasks, call tools, and automate real work across research, operations, and product workflows
+          </p>
         </div>
+
         <div class="card">
-          <i class="fas fa-cogs"></i>
-          <h4>Team Leadership</h4>
-          <p>Build and lead high-performing engineering teams aligned with business goals.</p>
+          <i>🧩</i>
+          <h4>AI‑Enabled Engineering Tools</h4>
+          <p>
+            Internal copilots and developer‑focused automation that help engineering teams move faster and reduce operational drag
+          </p>
         </div>
+
         <div class="card">
-          <i class="fas fa-rocket"></i>
-          <h4>Execution at Scale</h4>
-          <p>Bring structure, velocity, and confidence to product delivery.</p>
+          <i>🚀</i>
+          <h4>AI Architecture & Prototyping</h4>
+          <p>
+            From feasibility to system design to the first working version — practical, scalable AI features that ship quickly
+          </p>
         </div>
+
       </div>
     </div>
   </section>
 
-  <section class="about">
+  <section class="about" id="about">
     <div class="container">
-      <h3>Why StratOS</h3>
-      <p>With deep experience across startups and enterprise, StratOS partners with founders and product leaders to align technology with vision. Whether you're launching your first product or scaling to millions of users, we bring clarity, speed, and technical excellence.</p>
+      <h3>How I Work</h3>
+      <p>
+        I partner directly with founders, CTOs, and engineering teams  
+        Clear architecture, fast iteration, and systems that deliver real value
+      </p>
+      <p>
+        You get someone who can think strategically, architect the system, and build it — not just advise from the sidelines
+      </p>
     </div>
   </section>
 
   <section class="contact" id="contact">
     <div class="container">
-      <h3>Let's Talk</h3>
-      <p>Ready to explore how StratOS can support your company? Reach out to schedule a free consultation.</p>
-      <a href="mailto:strat-os.contact@proton.me" class="btn secondary">Contact us</a>
+      <h3>Let’s Build Something Real</h3>
+      <p>
+        If you're exploring AI or want to bring automation into your product or engineering workflows, let's design and ship the first version together
+      </p>
+      <a href="mailto:strat-os.contact@proton.me" class="btn secondary">Email Me</a>
     </div>
   </section>
 
   <footer>
-    <div class="container">
-      <p>&copy; 2024 StratOS. All rights reserved.</p>
-    </div>
+    <p>© <span id="year"></span> StratOS. All rights reserved.</p>
   </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
 </body>
 </html>
